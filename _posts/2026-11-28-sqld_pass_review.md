@@ -8,10 +8,10 @@ pin: true
 
 2026년 제 63회 SQLD 11월 14일 시험 가채점 합격 후, 후기 남깁니다
 
-제 가채점 점수는 70점입니다  
-안정적인 점수라서 합격할 것 같아요ㅎㅎ
+제 가채점 점수는 70점이었고,  
+최종 결과는 가채점 점수보다 2점 높은 **72점**이 나왔어요 😆
 
-![sqld_pass_result](/assets/img/sqld_pass_result.png){:width="500"}
+![final_sqld_pass_result](/assets/img/final_sqld_pass_result.png){:width="500"}
 
 정보처리기사 실기를 보고 바로 SQLD 준비를 했던지라, 순수 공부 기간은 6일 정도였는데요.  
 어떻게 준비했는지 얘기해 드리겠습니다~!
